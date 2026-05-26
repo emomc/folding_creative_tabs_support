@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.example.folding_creative_tabs_support.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [],
+  "client": [
+    "CreativeModeInventoryScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "minVersion": "0.8"
+}
